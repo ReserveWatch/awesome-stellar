@@ -169,7 +169,6 @@ If you're new to Stellar start here 👇
 
 - [ReserveWatch](https://thereservewatch.com/ledger/stellar) - Independent, read-only monitor of on-ledger data for tokenized-commodity issuers: supply, holders, liquidity, and peg versus spot. Free, no account required. Does not verify vaults, reserves, or audits.
 
-
 ## Developer Resources 
 
 - [Stellar Dev Digest](https://stellar.us9.list-manage.com/subscribe?u=c001d97369b7a10d224c23867&id=e1f435dc0a) - Weekly newsletter covering all things around the Stellar developer ecosystem. 
